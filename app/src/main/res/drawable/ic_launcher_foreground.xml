@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Rounded Video Frame container within the 66dp center safe zone -->
+    <path
+        android:pathData="M28,28 H80 V80 H28 Z"
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeColor="#FF2E93" />
+    <!-- Cinematic frame corners -->
+    <path
+        android:pathData="M28,40 V28 H40 M80,40 V28 H68 M28,68 V80 H40 M80,68 V80 H68"
+        android:strokeWidth="5"
+        android:strokeColor="#FFFFFF" />
+    <!-- Center solid play overlay representing Live Video conversion -->
+    <path
+        android:pathData="M46,42 L66,54 L46,66 Z"
+        android:fillColor="#FFFFFF" />
+</vector>

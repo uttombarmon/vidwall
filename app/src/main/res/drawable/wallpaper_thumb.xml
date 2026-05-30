@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+    <!-- Dark deep background card -->
+    <path
+        android:pathData="M10,10 H118 V118 H10 Z"
+        android:fillColor="#1E1E24" />
+    <!-- Gradient accent circle indicator -->
+    <path
+        android:pathData="M64,64m-36,0a36,36 0,1 1,72 0a36,36 0,1 1,-72 0"
+        android:fillColor="#2D2D3A" />
+    <!-- Sharp elegant video play symbol -->
+    <path
+        android:pathData="M54,46 L82,64 L54,82 Z"
+        android:fillColor="#FF2E93" />
+</vector>
